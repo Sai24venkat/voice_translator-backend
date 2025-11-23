@@ -1,0 +1,29 @@
+# Flask Framework
+Flask
+Flask-CORS
+Flask-Limiter
+python-dotenv
+
+# API Integration
+requests
+google-generativeai
+
+# Audio Processing
+librosa
+soundfile
+numpy
+scipy
+gtts
+pygame
+
+# ML/AI
+transformers
+torch
+
+# Validation
+pydantic
+marshmallow
+
+# Utilities
+Werkzeug
+gunicorn
